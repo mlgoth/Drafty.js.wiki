@@ -15,3 +15,16 @@ Drafty.js is JavaScript, PHP and HTML/CSS to save and restore draft versions of 
 * Support for drafts for other types of input fields, such as <select> and radio buttons
 * Autosaving when user idles in order to be more unobtrusive
 * Support for UTF-8 (only ISO 8859 is known to work currently)
+
+## Details ##
+
+Object properties and methods
+
+Drafty.saving_cb
+Drafty.ajax_url
+
+constructor()
+save_draft()
+restore_draft()
+
+* 
