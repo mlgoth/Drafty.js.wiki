@@ -1,30 +1,36 @@
-Drafty.js is JavaScript, PHP and HTML/CSS to save and restore draft versions of HTML text input fields. The included AJAX backend-script (backdraft-mysql.ajax.php) allows for saving and restoring the draft data in a MySQL database, but it's easy to roll your own AJAX backend for any database in any language you want.
+Drafty.js is JavaScript to save and restore draft versions of HTML text input fields. The included AJAX backend-script (backdraft-mysql.ajax.php) allows for saving draft data to a MySQL database, but it's easy to roll your own AJAX backend for any storage in any language you want.
+
+The Drafty.js functionality allows for text input by the user to be transparently backed up on a remote server guarding the input against browser and OS crashes, user clumsiness, power failures, flooding and nuclear strikes.
+
+Think Evernote Note History meets the draft feature in the Gmail web app.
 
 ## Features ##
 
 * Save drafts automatically every N seconds in the background
 * Save drafts programmatically from JS by invoking Drafty.save_draft()
 * Let user save drafts manually with a button invoking save_draft()
-* Each draft can have as many or as few generations as you need
+* Each draft can have as many or as few generations as you need - Drafty can keep track of multiple draft versions
 * User can restore any draft version from the existing drafts any time
-* Support for multiple website users - their drafts are kept seperate!
+* Support for multiple website users - their drafts are kept seperate
 
 ## Future features ##
 
-* Save/handle forms - multiple HTML input fields - as a single draft
-* Support for drafts for other types of input fields, such as <select> and radio buttons
-* Autosaving when user idles in order to be more unobtrusive
-* Support for UTF-8 (only ISO 8859 is known to work currently)
+* Support saving multiple HTML input fields as a single draft (forms)
+* Support for drafts for other types of input fields, such as select-lists and radio buttons
+* Autosave when user is idle/not typing in order to be more unobtrusive
+* Support for UTF-8 - only ISO-8859 is known to work currently
 
 ## Details ##
 
 Object properties and methods
 
 Drafty.saving_cb
-Drafty.ajax_url
+Drafty.backend_url
 
-constructor()
+Constructor
 save_draft()
-restore_draft()
-
+restore_draft(genno)
+refresh_genlist()
+kill_all()
+autosave_setup(secs)
 * 
