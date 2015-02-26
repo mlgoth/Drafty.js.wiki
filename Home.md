@@ -24,13 +24,16 @@ Think Evernote Note History meets the draft feature in the Gmail web app.
 
 Object properties and methods
 
-Drafty.saving_cb
-Drafty.backend_url
+* Drafty.saving_cb
+* Drafty.backend_url
 
-Constructor
-save_draft()
-restore_draft(genno)
-refresh_genlist()
-kill_all()
-autosave_setup(secs)
-* 
+* Constructor
+* save_draft()
+* restore_draft(genno)
+* refresh_genlist()
+* kill_all()
+* autosave_setup(secs)
+
+HTML ids and classes used
+
+* #drafty-logpane
