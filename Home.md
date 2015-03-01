@@ -4,10 +4,6 @@ The Drafty.js functionality allows for text input by the user to be transparentl
 
 Think Evernote Note History meets the draft feature in the Gmail web app.
 
-Online Drafty.js demo is almost up - http://www.gyzzz.eu/drafty-js/ - if it doesn't work, try again after the weekend after I put some finishing touches to it :-)
-
-This is the included demo-drafty.html page in action.
-
 ## Features ##
 
 * Save drafts automatically every N seconds in the background
