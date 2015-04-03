@@ -23,7 +23,7 @@ Think Evernote Note History meets the draft feature in the Gmail web app.
 
 * Proven support for UTF-8 - only Latin-1 (ISO-8859) is tested
 * Aim for autosaving when user is idle/not typing in order to be more unobtrusive
-* Alternative storage: HTML5 localStorage[] as storage method to the AJAX backend script
+* Alternative storage: HTML5 localStorage[] for a less secure local storage media that does not rely on a backend script
 * Better error checking, any AJAX script failure should make the inputs turn pink
 
 ## Demonstration ##
