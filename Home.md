@@ -27,6 +27,18 @@ An online demonstration is available to try out Drafty.js:
 
 This is demo-drafty.html and backdraft-mysql.ajax.php in action.
 
+## Installation ##
+
+To get the demonstration page up and running with Drafty.js:
+
+* Copy the files to somewhere within your webservers document root
+* Copy mysql-setup.php-dist to mysql-setup.php and edit database name, login and password
+* Create the sample drafts table:
+    $ mysql mydatabase <table-drafts.sql
+* Open demo-drafty.html in your HTML5-able browser and watch the magic
+
+If magic does not surface with reasonable ease, feel free to contact me.
+
 ## Details ##
 
 Object properties and methods
