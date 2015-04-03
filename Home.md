@@ -1,6 +1,8 @@
-Drafty.js is JavaScript to save and restore draft versions of HTML text input fields. The included AJAX backend-script (backdraft-mysql.ajax.php) allows for saving draft data to a MySQL database, but it's easy to roll your own AJAX backend for any storage in any language you want.
+Drafty.js is JavaScript to save and restore draft versions of HTML text input fields.
 
-The Drafty.js functionality allows for yet unsaved webpage input like <textarea> to be transparently backed up to a remote server safeguarding user input against browser and OS crashes, user clumsiness, power failures, flooding and nuclear strikes.
+The included AJAX backend-script (backdraft-mysql.ajax.php) allows for saving draft data to a MySQL database, but it's easy to roll your own AJAX backend for any storage in any language you want.
+
+Drafty.js allows webpage input like <textarea> to be transparently backed up to a remote server safeguarding unsaved user input against browser and OS crashes, user clumsiness, power failures and nuclear strikes.
 
 Think Evernote Note History meets the draft feature in the Gmail web app.
 
@@ -8,25 +10,25 @@ Think Evernote Note History meets the draft feature in the Gmail web app.
 
 ## Features ##
 
-* Save drafts automatically every N seconds in the background
-* Save drafts programmatically from JS by calling Drafty.save_draft()
-* Let user save drafts manually with a button invoking save_draft()
-* Support saving multiple HTML input fields as a single draft by specifying a CSS class name
-* Each draft can have as many or as few generations as you need - Drafty can keep track of multiple draft versions
+* Timed autosaves: Save a new draft automatically every N seconds in the background
+* Save drafts programmatically from JaveScript by calling Drafty.save_draft()
+* Let users save drafts manually with a button invoking save_draft()
+* Supports saving multiple HTML input fields as a single draft by specifying a CSS class name
+* Each draft can have as many or as few generations as needed - Drafty can keep track of multiple draft versions
 * User can restore any draft version from the existing drafts as needed and browse the version history
 * Support for multiple website users - their drafts are kept seperate
 * Decent error checking, so that you don't have to code it
 
 ## Future features ##
 
-* Proven support for UTF-8 - only ISO-8859 is tested
-* Autosave when user is idle/not typing in order to be more unobtrusive
-* Using HTML5 localStorage[] as an alternative storage method to the AJAX backend script
-* Better error checking
+* Proven support for UTF-8 - only Latin-1 (ISO-8859) is tested
+* Aim for autosaving when user is idle/not typing in order to be more unobtrusive
+* Alternative storage: HTML5 localStorage[] as storage method to the AJAX backend script
+* Better error checking, any AJAX script failure should make the inputs turn pink
 
 ## Demonstration ##
 
-An online demonstration is available to try out Drafty.js:
+An online demonstration is almost available to try out Drafty.js:
 
    http://mlgoth.gyzzz.eu/drafty-js/
 
