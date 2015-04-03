@@ -9,16 +9,23 @@ Think Evernote Note History meets the draft feature in the Gmail web app.
 * Save drafts automatically every N seconds in the background
 * Save drafts programmatically from JS by calling Drafty.save_draft()
 * Let user save drafts manually with a button invoking save_draft()
+* Support saving multiple HTML input fields as a single draft by specifying the CSS class name
 * Each draft can have as many or as few generations as you need - Drafty can keep track of multiple draft versions
 * User can restore any draft version from the existing drafts any time
 * Support for multiple website users - their drafts are kept seperate
 
 ## Future features ##
 
-* Support saving multiple HTML input fields as a single draft (forms)
-* Support for drafts for other types of input fields, such as select-lists and radio buttons
 * Autosave when user is idle/not typing in order to be more unobtrusive
 * Support for UTF-8 - only ISO-8859 is known to work currently
+
+## Demonstration ##
+
+An online demonstration is available to try out Drafty.js:
+
+   http://mlgoth.gyzzz.eu/drafty-js/
+
+This is demo-drafty.html and backdraft-mysql.ajax.php in action.
 
 ## Details ##
 
