@@ -13,11 +13,14 @@ Think Evernote Note History meets the draft feature in the Gmail web app.
 * Each draft can have as many or as few generations as you need - Drafty can keep track of multiple draft versions
 * User can restore any draft version from the existing drafts any time
 * Support for multiple website users - their drafts are kept seperate
+* Decent error checking, so you don't have to code it
 
 ## Future features ##
 
-* Autosave when user is idle/not typing in order to be more unobtrusive
 * Support for UTF-8 - only ISO-8859 is known to work currently
+* Better error checking
+* Autosave when user is idle/not typing in order to be more unobtrusive
+* Using HTML5 localStorage[] as an alternative storage method to the AJAX backend script
 
 ## Demonstration ##
 
