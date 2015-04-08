@@ -1,25 +1,41 @@
 # Interfacing with Drafty.js #
 
-# Drafty object constructor
+## Drafty object constructor
 
-# Object properties that can be overridden/changed
+var Drafty = function(draft_ident, html_id) {
 
-Drafty.saving_cb
-Drafty.backend_url
+Required arguments:
+   draft_ident :+1: 
 
-# Object methods #
+Uniquely identifies this particular draft - used as key in SQL db and localStorage[] to keep the drafts saved on this page separate from drafts on other pages.
 
-## save_draft()
+Optional arguments:
+   html_id     : HTML id or class of input field(s) to save as drafts
 
-## restore_draft(genno)
 
-## refresh_genlist()
+## Object properties that can be overridden/changed
 
-## kill_all()
+### Drafty.saving_cb
 
-## autosave_setup(secs)
+### Drafty.backend_url
 
-## toggle_devmode()
+### umsgs
+
+English texts for the messages that Drafy.js outputs to #drafty-umsgs. Override these to support other languages.
+
+## Object methods
+
+### save_draft()
+
+### restore_draft(genno)
+
+### refresh_genlist()
+
+### kill_all()
+
+### autosave_setup(secs)
+
+### toggle_devmode()
 
 # HTML id's #
 
@@ -37,6 +53,8 @@ Drafty.backend_url
 
 The default class to save drafts for, if no class or id is supplied to the constructor.
 All HTML inputs to be saved as drafts should use this class.
+
+## drafty-box
 
 ## drafty-link
 
