@@ -2,7 +2,7 @@ Drafty.js is JavaScript to save and restore draft versions of HTML text input fi
 
 The included AJAX backend-script (backdraft-mysql.ajax.php) allows for saving draft data to a MySQL database, but it's easy to roll your own AJAX backend for any storage in any language you want.
 
-Drafty.js allows webpage input like <textarea> to be transparently backed up to a remote server safeguarding unsaved user input against browser and OS crashes, user clumsiness, power failures, etc.
+Drafty.js allows webpage input like <textarea> to be transparently backed up to a remote server safeguarding unsaved user input against browser, tab and OS crashes, user clumsiness, power failures, et al.
 
 Think Evernote Note History meets the draft feature in the Gmail web app.
 
@@ -13,7 +13,7 @@ Think Evernote Note History meets the draft feature in the Gmail web app.
 * Let users save drafts manually with a button invoking save_draft()
 * Save multiple related HTML input fields as a single draft by specifying a CSS class name
 * Each draft can have as many or as few generations as needed - Drafty can keep track of multiple draft versions
-* User can restore any draft version from the existing drafts as needed by browsing the saved draft versions
+* Users can restore any draft version from the existing drafts as wanted or browse the version list
 * Support for multiple website users - their drafts are kept separate
 * Decent error checking, so that you don't have to code it
 
@@ -21,8 +21,8 @@ Think Evernote Note History meets the draft feature in the Gmail web app.
 
 * Proven support for UTF-8 - only Latin-1 (ISO-8859) is tested
 * Aim for autosaving when user is idle (not typing) in order to be more unobtrusive
-* Alternative storage: HTML5 localStorage[] for a less secure local storage media that does not rely on a backend script
-* Better error checking, any AJAX script failure should make the inputs turn pink
+* Alternative storage: HTML5 localStorage[] for a less secure local storage media, which does not rely on a backend script
+* Better error checking
 
 ## Demonstration
 
@@ -46,6 +46,6 @@ If magic does not surface with reasonable ease, feel free to contact me.
 
 ## Details
 
-Interfacing with Drafty.js
+[Interfacing with Drafty.js](Interfacing)
 
 See demo-drafty.html for working HTML, CSS and JavaScript code providing a fairly full featured implementation of using Drafty.js.
