@@ -9,8 +9,7 @@ Think Evernote note history meets the draft feature in the Gmail web app.
 ## Features ##
 
 * Timed autosaves: Save a new draft automatically every N seconds in the background.
-* Save drafts programmatically from JavaScript by calling Drafty.save_draft()
-* Let users save drafts manually with a button invoking save_draft()
+* Save drafts programmatically from JavaScript by calling Drafty.save_draft() or attach save_draft() to a button for manual user saves.
 * Save multiple related HTML input fields as a single draft by specifying a CSS class name.
 * Each draft can have as many or as few generations as wanted - Drafty.js can keep track of multiple draft versions.
 * Users can restore any draft version from the existing drafts as wanted or browse the version list.
