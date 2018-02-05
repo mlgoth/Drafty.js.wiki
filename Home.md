@@ -39,6 +39,9 @@ To get the demonstration page up and running with Drafty.js on your own site:
 * Copy mysql-setup.php-dist to mysql-setup.php and edit database name, login and password.
 * Create the sample drafts table:
     $ mysql mydatabase <table-drafts.sql
+* To verify that MySQL access is working, you can run the backend script from the shell:
+    $ ./backdraft-mysql.ajax.php
+  This will do some tests and output error messages, if anything is wrongly setup.
 * Open demo-drafty.html in your HTML5-able browser and watch the magic.
 
 If magic does not surface with reasonable ease, feel free to contact me.
