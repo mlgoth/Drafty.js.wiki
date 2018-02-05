@@ -19,13 +19,21 @@ Optional arguments:
 
 ### Drafty.backend_url
 
+If using a backend script to save drafts, this is the URL for it. Defaults to 'backdraft-mysql.ajax.php' - replace as needed after object construction.
+
 ### umsgs
 
 English texts for the messages that Drafy.js outputs to #drafty-umsgs. Override these to support other languages.
 
 ## Object methods
 
+### set_userid(userid)
+
+If your code supports multiple users, then you need to let Draft.js know about it by calling this after object creation with a numeric or alphanumeric userid.
+
 ### save_draft()
+
+Save draft version of the input field(s) specified when constructing the Drafty.js object.
 
 ### restore_draft(genno)
 
@@ -39,11 +47,15 @@ English texts for the messages that Drafy.js outputs to #drafty-umsgs. Override 
 
 # HTML id's #
 
-## drafty-umsg
+## drafty-box
+
+This element contains draft-genlist and can be hidden initially. A header may be defined before drafty-genlist.
 
 ## drafty-genlist
 
-## drafty-box
+Drafty.js updates this element with HTML to show the user the current list of saved drafts.
+
+## drafty-umsg
 
 ## drafty-logpane
 
