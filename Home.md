@@ -2,7 +2,7 @@ Drafty.js is JavaScript to save and restore draft versions of HTML text input fi
 
 The included AJAX backend-script (backdraft-mysql.ajax.php) allows for saving draft data to a MySQL database, but it's easy to roll your own AJAX backend for any storage in any language that you want.
 
-Drafty.js allows webpage input like `<textarea>` to be transparently backed up to a remote server safeguarding unsaved user input against browser, tab and OS crashes, user clumsiness, power failures, et al.
+Drafty.js allows webpage input fields like `<textarea>` to be transparently backed up to a remote server safeguarding unsaved user input against browser, tab and OS crashes, user clumsiness, power failures, et al.
 
 Think Evernote note history meets the draft feature in the Gmail web app.
 
@@ -27,7 +27,7 @@ Think Evernote note history meets the draft feature in the Gmail web app.
 
 An online demonstration is available to try out Drafty.js:
 
-   http://mlgoth.gyzzz.eu/drafty-js/
+   http://drafty.line.pm/drafty-js/
 
 This is demo-drafty.html and backdraft-mysql.ajax.php in action.
 
@@ -40,7 +40,7 @@ To get the demonstration page up and running with Drafty.js on your own site:
 * Create the sample drafts table:
     $ mysql mydatabase <table-drafts.sql
 * To verify that MySQL access is working, you can run the backend script from the shell:
-    $ ./backdraft-mysql.ajax.php
+    $ php backdraft-mysql.ajax.php
   This will do some tests and output error messages, if anything is wrongly setup.
 * Open demo-drafty.html in your HTML5-able browser and watch the magic.
 
